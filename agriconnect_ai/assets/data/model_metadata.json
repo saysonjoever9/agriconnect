@@ -1,0 +1,330 @@
+{
+  "id": "plantvillage-38class",
+  "name": "PlantVillage Leaf Disease Classifier (38 classes)",
+  "version": "plantvillage-38class-1.0.0",
+  "input_size": 224,
+  "confidence_threshold": 0.6,
+  "margin_threshold": 0.15,
+  "crops": [
+    "Apple",
+    "Blueberry",
+    "Cherry",
+    "Corn (maize)",
+    "Grape",
+    "Orange",
+    "Peach",
+    "Bell pepper",
+    "Potato",
+    "Raspberry",
+    "Soybean",
+    "Squash",
+    "Strawberry",
+    "Tomato"
+  ],
+  "classes": [
+    {
+      "index": 0,
+      "key": "apple_scab",
+      "crop": "Apple",
+      "disease_name": "Apple scab",
+      "healthy": false,
+      "label": "apple apple scab"
+    },
+    {
+      "index": 1,
+      "key": "apple_black_rot",
+      "crop": "Apple",
+      "disease_name": "Apple black rot",
+      "healthy": false,
+      "label": "apple black rot"
+    },
+    {
+      "index": 2,
+      "key": "apple_cedar_apple_rust",
+      "crop": "Apple",
+      "disease_name": "Apple cedar apple rust",
+      "healthy": false,
+      "label": "apple cedar apple rust"
+    },
+    {
+      "index": 3,
+      "key": "apple_healthy",
+      "crop": "Apple",
+      "disease_name": "No disease detected (apple)",
+      "healthy": true,
+      "label": "apple healthy"
+    },
+    {
+      "index": 4,
+      "key": "blueberry_healthy",
+      "crop": "Blueberry",
+      "disease_name": "No disease detected (blueberry)",
+      "healthy": true,
+      "label": "blueberry healthy"
+    },
+    {
+      "index": 5,
+      "key": "cherry_powdery_mildew",
+      "crop": "Cherry",
+      "disease_name": "Cherry powdery mildew",
+      "healthy": false,
+      "label": "cherry including sour powdery mildew"
+    },
+    {
+      "index": 6,
+      "key": "cherry_healthy",
+      "crop": "Cherry",
+      "disease_name": "No disease detected (cherry)",
+      "healthy": true,
+      "label": "cherry including sour healthy"
+    },
+    {
+      "index": 7,
+      "key": "corn_cercospora_gray_leaf_spot",
+      "crop": "Corn (maize)",
+      "disease_name": "Cercospora leaf spot (gray leaf spot)",
+      "healthy": false,
+      "label": "corn maize cercospora leaf spot gray leaf spot"
+    },
+    {
+      "index": 8,
+      "key": "corn_common_rust",
+      "crop": "Corn (maize)",
+      "disease_name": "Common rust",
+      "healthy": false,
+      "label": "corn maize common rust"
+    },
+    {
+      "index": 9,
+      "key": "corn_northern_leaf_blight",
+      "crop": "Corn (maize)",
+      "disease_name": "Northern leaf blight",
+      "healthy": false,
+      "label": "corn maize northern leaf blight"
+    },
+    {
+      "index": 10,
+      "key": "corn_healthy",
+      "crop": "Corn (maize)",
+      "disease_name": "No disease detected (corn)",
+      "healthy": true,
+      "label": "corn maize healthy"
+    },
+    {
+      "index": 11,
+      "key": "grape_black_rot",
+      "crop": "Grape",
+      "disease_name": "Grape black rot",
+      "healthy": false,
+      "label": "grape black rot"
+    },
+    {
+      "index": 12,
+      "key": "grape_esca",
+      "crop": "Grape",
+      "disease_name": "Esca (black measles)",
+      "healthy": false,
+      "label": "grape esca black measles"
+    },
+    {
+      "index": 13,
+      "key": "grape_leaf_blight",
+      "crop": "Grape",
+      "disease_name": "Grape leaf blight (Isariopsis leaf spot)",
+      "healthy": false,
+      "label": "grape leaf blight isariopsis leaf spot"
+    },
+    {
+      "index": 14,
+      "key": "grape_healthy",
+      "crop": "Grape",
+      "disease_name": "No disease detected (grape)",
+      "healthy": true,
+      "label": "grape healthy"
+    },
+    {
+      "index": 15,
+      "key": "orange_huanglongbing",
+      "crop": "Orange",
+      "disease_name": "Citrus greening (huanglongbing)",
+      "healthy": false,
+      "label": "orange haunglongbing citrus greening"
+    },
+    {
+      "index": 16,
+      "key": "peach_bacterial_spot",
+      "crop": "Peach",
+      "disease_name": "Peach bacterial spot",
+      "healthy": false,
+      "label": "peach bacterial spot"
+    },
+    {
+      "index": 17,
+      "key": "peach_healthy",
+      "crop": "Peach",
+      "disease_name": "No disease detected (peach)",
+      "healthy": true,
+      "label": "peach healthy"
+    },
+    {
+      "index": 18,
+      "key": "pepper_bell_bacterial_spot",
+      "crop": "Bell pepper",
+      "disease_name": "Bacterial spot (bell pepper)",
+      "healthy": false,
+      "label": "pepper bell bacterial spot"
+    },
+    {
+      "index": 19,
+      "key": "pepper_bell_healthy",
+      "crop": "Bell pepper",
+      "disease_name": "No disease detected (bell pepper)",
+      "healthy": true,
+      "label": "pepper bell healthy"
+    },
+    {
+      "index": 20,
+      "key": "potato_early_blight",
+      "crop": "Potato",
+      "disease_name": "Potato early blight",
+      "healthy": false,
+      "label": "potato early blight"
+    },
+    {
+      "index": 21,
+      "key": "potato_late_blight",
+      "crop": "Potato",
+      "disease_name": "Potato late blight",
+      "healthy": false,
+      "label": "potato late blight"
+    },
+    {
+      "index": 22,
+      "key": "potato_healthy",
+      "crop": "Potato",
+      "disease_name": "No disease detected (potato)",
+      "healthy": true,
+      "label": "potato healthy"
+    },
+    {
+      "index": 23,
+      "key": "raspberry_healthy",
+      "crop": "Raspberry",
+      "disease_name": "No disease detected (raspberry)",
+      "healthy": true,
+      "label": "raspberry healthy"
+    },
+    {
+      "index": 24,
+      "key": "soybean_healthy",
+      "crop": "Soybean",
+      "disease_name": "No disease detected (soybean)",
+      "healthy": true,
+      "label": "soybean healthy"
+    },
+    {
+      "index": 25,
+      "key": "squash_powdery_mildew",
+      "crop": "Squash",
+      "disease_name": "Powdery mildew (squash)",
+      "healthy": false,
+      "label": "squash powdery mildew"
+    },
+    {
+      "index": 26,
+      "key": "strawberry_leaf_scorch",
+      "crop": "Strawberry",
+      "disease_name": "Strawberry leaf scorch",
+      "healthy": false,
+      "label": "strawberry leaf scorch"
+    },
+    {
+      "index": 27,
+      "key": "strawberry_healthy",
+      "crop": "Strawberry",
+      "disease_name": "No disease detected (strawberry)",
+      "healthy": true,
+      "label": "strawberry healthy"
+    },
+    {
+      "index": 28,
+      "key": "tomato_bacterial_spot",
+      "crop": "Tomato",
+      "disease_name": "Tomato bacterial spot",
+      "healthy": false,
+      "label": "tomato bacterial spot"
+    },
+    {
+      "index": 29,
+      "key": "tomato_early_blight",
+      "crop": "Tomato",
+      "disease_name": "Tomato early blight",
+      "healthy": false,
+      "label": "tomato early blight"
+    },
+    {
+      "index": 30,
+      "key": "tomato_late_blight",
+      "crop": "Tomato",
+      "disease_name": "Tomato late blight",
+      "healthy": false,
+      "label": "tomato late blight"
+    },
+    {
+      "index": 31,
+      "key": "tomato_leaf_mold",
+      "crop": "Tomato",
+      "disease_name": "Tomato leaf mold",
+      "healthy": false,
+      "label": "tomato leaf mold"
+    },
+    {
+      "index": 32,
+      "key": "tomato_septoria_leaf_spot",
+      "crop": "Tomato",
+      "disease_name": "Tomato Septoria leaf spot",
+      "healthy": false,
+      "label": "tomato septoria leaf spot"
+    },
+    {
+      "index": 33,
+      "key": "tomato_spider_mites",
+      "crop": "Tomato",
+      "disease_name": "Two-spotted spider mite damage",
+      "healthy": false,
+      "label": "tomato spider mites two spotted spider mite"
+    },
+    {
+      "index": 34,
+      "key": "tomato_target_spot",
+      "crop": "Tomato",
+      "disease_name": "Tomato target spot",
+      "healthy": false,
+      "label": "tomato target spot"
+    },
+    {
+      "index": 35,
+      "key": "tomato_yellow_leaf_curl_virus",
+      "crop": "Tomato",
+      "disease_name": "Tomato yellow leaf curl virus",
+      "healthy": false,
+      "label": "tomato tomato yellow leaf curl virus"
+    },
+    {
+      "index": 36,
+      "key": "tomato_mosaic_virus",
+      "crop": "Tomato",
+      "disease_name": "Tomato mosaic virus",
+      "healthy": false,
+      "label": "tomato tomato mosaic virus"
+    },
+    {
+      "index": 37,
+      "key": "tomato_healthy",
+      "crop": "Tomato",
+      "disease_name": "No disease detected (tomato)",
+      "healthy": true,
+      "label": "tomato healthy"
+    }
+  ]
+}

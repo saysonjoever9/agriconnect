@@ -1,0 +1,5 @@
+crop,variety,region,market,unit,price_min,price_max,price_avg,source,source_url,observed_at
+Tomato,Diamante Max,Laguna,San Pablo City Public Market,kg,40.00,60.00,50.00,OPERATOR SAMPLE - NOT LIVE DATA,https://example.org/replace-with-verified-source,2026-01-15T02:00:00Z
+Tomato,Diamante Max,Laguna,San Pablo City Public Market,kg,45.00,65.00,55.00,OPERATOR SAMPLE - NOT LIVE DATA,https://example.org/replace-with-verified-source,2026-01-16T02:00:00Z
+Eggplant,Long Purple,Batangas,Lipa City Market,kg,35.00,50.00,42.50,OPERATOR SAMPLE - NOT LIVE DATA,https://example.org/replace-with-verified-source,2026-01-16T02:00:00Z
+Ampalaya,Local Green,Batangas,Lipa City Market,kg,70.00,95.00,82.50,OPERATOR SAMPLE - NOT LIVE DATA,https://example.org/replace-with-verified-source,2026-01-16T02:00:00Z

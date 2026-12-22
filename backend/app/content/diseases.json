@@ -1,0 +1,382 @@
+[
+  {
+    "key": "apple_scab",
+    "crop": "Apple",
+    "disease_name": "Apple scab",
+    "healthy": false,
+    "summary": "A fungal leaf and fruit disease caused by Venturia inaequalis. It spreads in cool, wet spring weather and can reduce fruit quality and yield.",
+    "symptoms": ["Olive-green to black velvety spots on leaves and fruit", "Leaf spots may turn yellow and cause early leaf drop", "Dark, corky, cracked patches on mature fruit"],
+    "management": ["Remove and dispose of fallen infected leaves away from the orchard", "Prune branches to open the canopy and improve airflow", "Ask your local agriculture office about approved fungicides and the right timing"],
+    "prevention": ["Choose scab-resistant varieties where available", "Avoid overhead irrigation that keeps leaves wet for long periods", "Keep a scouting record of new spots after rain"]
+  },
+  {
+    "key": "apple_black_rot",
+    "crop": "Apple",
+    "disease_name": "Apple black rot",
+    "healthy": false,
+    "summary": "A fungal disease of apple leaves, fruit, and bark. Warm, humid conditions favour infection and fruit losses.",
+    "symptoms": ["Small purple specks that enlarge into tan or brown leaf spots", "Brown rotting areas on fruit, often with concentric rings", "Dark, sunken cankers on branches"],
+    "management": ["Prune out dead wood and cankered branches during dry weather", "Remove mummified fruit from trees and the ground", "Consult a local crop adviser before applying any fungicide"],
+    "prevention": ["Maintain good tree spacing and airflow", "Dispose of pruned infected material away from the orchard", "Inspect stored fruit regularly for rot"]
+  },
+  {
+    "key": "apple_cedar_apple_rust",
+    "crop": "Apple",
+    "disease_name": "Apple cedar apple rust",
+    "healthy": false,
+    "summary": "A fungal disease that needs juniper or cedar trees to complete its life cycle. It causes bright leaf spots and can mark fruit.",
+    "symptoms": ["Bright yellow-orange spots on the upper leaf surface", "Orange, tube-like structures under leaves in wet weather", "Yellow-orange spots on fruit near the calyx"],
+    "management": ["Remove nearby juniper or cedar hosts where practical", "Collect and destroy fallen infected leaves", "Ask an extension worker about approved protectant sprays"],
+    "prevention": ["Plant apple varieties with good rust tolerance", "Keep the orchard well ventilated", "Scout new growth during cool, damp periods"]
+  },
+  {
+    "key": "apple_healthy",
+    "crop": "Apple",
+    "disease_name": "No disease detected (apple)",
+    "healthy": true,
+    "summary": "The model found no disease class stronger than its confidence threshold. This does not prove the leaf is disease-free.",
+    "symptoms": ["No clear disease pattern was identified in the photographed leaf"],
+    "management": ["Continue routine scouting of leaves, shoots, and fruit", "Keep notes on watering, fertilizer, and weather", "Isolate or re-check plants that later show suspicious symptoms"],
+    "prevention": ["Keep the canopy open for airflow", "Avoid wetting leaves late in the day", "Remove fallen fruit and pruned wood from the orchard"]
+  },
+  {
+    "key": "blueberry_healthy",
+    "crop": "Blueberry",
+    "disease_name": "No disease detected (blueberry)",
+    "healthy": true,
+    "summary": "The model found no disease class stronger than its confidence threshold. This does not prove the plant is disease-free.",
+    "symptoms": ["No clear disease pattern was identified in the photographed leaf"],
+    "management": ["Scout new growth weekly for spots or wilting", "Check that irrigation and drainage are working well", "Record any change so it can be compared over time"],
+    "prevention": ["Use clean mulch around plants", "Avoid overhead watering that wets leaves for long periods", "Keep weeds down to improve airflow"]
+  },
+  {
+    "key": "cherry_powdery_mildew",
+    "crop": "Cherry",
+    "disease_name": "Cherry powdery mildew",
+    "healthy": false,
+    "summary": "A fungal disease that produces a white powdery coating on leaves and young shoots, especially in humid weather with moderate temperatures.",
+    "symptoms": ["White to grey powdery patches on leaves and shoots", "Young leaves may curl or distort", "Older leaves may turn yellow and drop early"],
+    "management": ["Prune to open the canopy and improve air movement", "Remove heavily affected shoots from the tree", "Ask your municipal agriculture office for a locally approved treatment"],
+    "prevention": ["Avoid excess nitrogen fertilizer that pushes soft growth", "Irrigate at the soil level rather than over the leaves", "Choose varieties with good mildew tolerance"]
+  },
+  {
+    "key": "cherry_healthy",
+    "crop": "Cherry",
+    "disease_name": "No disease detected (cherry)",
+    "healthy": true,
+    "summary": "The model found no disease class stronger than its confidence threshold. This does not prove the plant is disease-free.",
+    "symptoms": ["No clear disease pattern was identified in the photographed leaf"],
+    "management": ["Continue routine scouting, especially after rain", "Keep a record of leaf color and shoot growth", "Re-check any leaf that develops spots or curling"],
+    "prevention": ["Prune dead or crowded branches", "Keep the orchard floor free of infected leaves", "Water at the base of the tree"]
+  },
+  {
+    "key": "corn_cercospora_gray_leaf_spot",
+    "crop": "Corn (maize)",
+    "disease_name": "Cercospora leaf spot (gray leaf spot)",
+    "healthy": false,
+    "summary": "A fungal disease of maize leaves that spreads in warm, humid conditions and can reduce grain filling when it moves to upper leaves.",
+    "symptoms": ["Small tan spots that become rectangular grey-tan lesions", "Lesions run parallel to the leaf veins", "Affected leaves may dry and die early"],
+    "management": ["Remove or incorporate crop residue after harvest", "Avoid dense planting that keeps leaves wet", "Consult a local agronomist on resistant hybrids and fungicide timing"],
+    "prevention": ["Rotate with a non-host crop", "Choose hybrids with good gray leaf spot tolerance", "Scout lower leaves regularly during wet weather"]
+  },
+  {
+    "key": "corn_common_rust",
+    "crop": "Corn (maize)",
+    "disease_name": "Common rust",
+    "healthy": false,
+    "summary": "A fungal disease of maize that produces reddish-brown powdery pustules on leaves. It is favoured by cool, humid weather.",
+    "symptoms": ["Small cinnamon-brown pustules on both leaf surfaces", "Pustules rupture and release powdery spores", "Severe infections can yellow and dry leaves"],
+    "management": ["Scout plants regularly and note how quickly pustules spread", "Remove volunteer maize plants that may carry spores", "Ask an agronomist whether a fungicide is justified for your crop stage"],
+    "prevention": ["Plant rust-tolerant hybrids where available", "Avoid excessive nitrogen that creates very dense, soft growth", "Keep field records of disease pressure each season"]
+  },
+  {
+    "key": "corn_northern_leaf_blight",
+    "crop": "Corn (maize)",
+    "disease_name": "Northern leaf blight",
+    "healthy": false,
+    "summary": "A fungal disease that causes long grey-green to tan lesions on maize leaves. It can spread quickly in moderate temperatures and high humidity.",
+    "symptoms": ["Long cigar-shaped grey-green or tan lesions", "Lesions often start on lower leaves and move upward", "Severe blighting dries leaves and lowers yield"],
+    "management": ["Bury or remove infected maize residue after harvest", "Avoid continuous maize planting in the same field", "Seek local advice on resistant hybrids and fungicides"],
+    "prevention": ["Rotate with a non-host crop", "Use hybrids with good blight resistance", "Scout fields during prolonged wet weather"]
+  },
+  {
+    "key": "corn_healthy",
+    "crop": "Corn (maize)",
+    "disease_name": "No disease detected (corn)",
+    "healthy": true,
+    "summary": "The model found no disease class stronger than its confidence threshold. This does not prove the plant is disease-free.",
+    "symptoms": ["No clear disease pattern was identified in the photographed leaf"],
+    "management": ["Continue field scouting and record any new leaf symptoms", "Check nutrient status if leaves are pale or striped", "Re-check suspicious plants with a new close-up photo"],
+    "prevention": ["Rotate crops and manage crop residue", "Plant adapted hybrids with good disease tolerance", "Avoid working in wet fields which spreads some pathogens"]
+  },
+  {
+    "key": "grape_black_rot",
+    "crop": "Grape",
+    "disease_name": "Grape black rot",
+    "healthy": false,
+    "summary": "A fungal disease of grape leaves, shoots, and berries. Warm, wet weather during early fruit development increases risk.",
+    "symptoms": ["Small tan leaf spots with dark borders", "Berries turn brown, shrivel, and become hard black mummies", "Dark lesions on shoots"],
+    "management": ["Remove and destroy mummified berries and infected vines", "Open the canopy by pruning and shoot positioning", "Ask a local adviser about approved protectant sprays"],
+    "prevention": ["Keep the vineyard free of old fruit mummies", "Avoid dense foliage that stays wet", "Scout regularly from early flowering onward"]
+  },
+  {
+    "key": "grape_esca",
+    "crop": "Grape",
+    "disease_name": "Esca (black measles)",
+    "healthy": false,
+    "summary": "A complex wood disease of grapevines associated with several fungi. It causes distinctive leaf patterns and, in severe cases, vine decline.",
+    "symptoms": ["Yellow or reddish bands between leaf veins, with green tissue along the veins", "Dark streaks or decay inside the woody trunk", "Sudden wilting or dieback of shoots and vines"],
+    "management": ["Remove severely affected vines and dead wood", "Disinfect pruning tools between vines", "Consult a viticulture specialist before replanting"],
+    "prevention": ["Make clean pruning cuts and avoid large wounds", "Protect pruning wounds as advised locally", "Keep vines well nourished and avoid water stress"]
+  },
+  {
+    "key": "grape_leaf_blight",
+    "crop": "Grape",
+    "disease_name": "Grape leaf blight (Isariopsis leaf spot)",
+    "healthy": false,
+    "summary": "A fungal leaf disease of grape that causes brown spots and premature leaf fall in humid conditions.",
+    "symptoms": ["Irregular brown spots on leaves, often with darker margins", "Spots may join and cover large parts of the leaf", "Early yellowing and falling of affected leaves"],
+    "management": ["Collect and remove fallen leaves", "Prune to improve airflow through the canopy", "Ask your local agriculture office about approved fungicides"],
+    "prevention": ["Avoid overhead irrigation", "Keep vine rows well spaced", "Monitor leaves during the rainy season"]
+  },
+  {
+    "key": "grape_healthy",
+    "crop": "Grape",
+    "disease_name": "No disease detected (grape)",
+    "healthy": true,
+    "summary": "The model found no disease class stronger than its confidence threshold. This does not prove the vine is disease-free.",
+    "symptoms": ["No clear disease pattern was identified in the photographed leaf"],
+    "management": ["Continue scouting leaves and fruit clusters", "Check that pruning and trellising allow good airflow", "Re-photograph any leaf showing new spots"],
+    "prevention": ["Keep the vineyard floor clear of infected leaves", "Avoid excessive nitrogen and dense canopies", "Record disease pressure each season"]
+  },
+  {
+    "key": "orange_huanglongbing",
+    "crop": "Orange",
+    "disease_name": "Citrus greening (huanglongbing)",
+    "healthy": false,
+    "summary": "A serious bacterial disease of citrus spread by psyllid insects and infected planting material. There is no cure; early detection matters for orchard management.",
+    "symptoms": ["Asymmetrical yellow mottling on leaves", "Small, lopsided fruit with bitter juice and green color at the bottom", "Twig dieback and slow tree decline"],
+    "management": ["Report suspected cases to your local agriculture office immediately", "Remove and destroy confirmed infected trees as advised", "Control psyllid vectors only under local extension guidance"],
+    "prevention": ["Plant certified disease-free seedlings", "Inspect new trees before bringing them onto the farm", "Monitor for psyllids and mottled leaves regularly"]
+  },
+  {
+    "key": "peach_bacterial_spot",
+    "crop": "Peach",
+    "disease_name": "Peach bacterial spot",
+    "healthy": false,
+    "summary": "A bacterial disease of peach leaves and fruit that is worse in warm, wet weather with wind-driven rain.",
+    "symptoms": ["Small water-soaked leaf spots that turn purple-brown", "Spots may drop out, leaving shot-holes", "Pitted, dark spots on fruit"],
+    "management": ["Remove and destroy infected shoots and fruit", "Avoid overhead irrigation and working in wet orchards", "Ask a local plant pathologist about copper-based programs legal in your area"],
+    "prevention": ["Plant resistant or tolerant varieties", "Use windbreaks to reduce wind-driven rain", "Use certified clean planting material"]
+  },
+  {
+    "key": "peach_healthy",
+    "crop": "Peach",
+    "disease_name": "No disease detected (peach)",
+    "healthy": true,
+    "summary": "The model found no disease class stronger than its confidence threshold. This does not prove the tree is disease-free.",
+    "symptoms": ["No clear disease pattern was identified in the photographed leaf"],
+    "management": ["Keep scouting new leaves and fruit", "Prune to maintain an open canopy", "Re-check any leaf with holes or dark spots"],
+    "prevention": ["Keep the orchard floor clear of infected debris", "Avoid wetting foliage", "Record weather and disease patterns each season"]
+  },
+  {
+    "key": "pepper_bell_bacterial_spot",
+    "crop": "Bell pepper",
+    "disease_name": "Bacterial spot (bell pepper)",
+    "healthy": false,
+    "summary": "A bacterial disease favoured by warm, rainy weather. It causes leaf spots and rough scabby marks on pepper fruit.",
+    "symptoms": ["Small dark water-soaked spots on leaves", "Spots may have yellow halos and cause leaf drop", "Raised, scabby brown spots on fruit"],
+    "management": ["Remove infected plants and crop debris from the field", "Avoid overhead irrigation and handling wet plants", "Ask local extension staff about copper-based sprays and resistance management"],
+    "prevention": ["Use certified clean seed and seedlings", "Rotate away from peppers and tomatoes for at least two seasons", "Avoid working in the field when foliage is wet"]
+  },
+  {
+    "key": "pepper_bell_healthy",
+    "crop": "Bell pepper",
+    "disease_name": "No disease detected (bell pepper)",
+    "healthy": true,
+    "summary": "The model found no disease class stronger than its confidence threshold. This does not prove the plant is disease-free.",
+    "symptoms": ["No clear disease pattern was identified in the photographed leaf"],
+    "management": ["Scout leaves and fruit at least weekly", "Check water and nutrient management", "Take a new close-up photo if symptoms appear"],
+    "prevention": ["Rotate with non-solanaceous crops", "Use mulching to reduce soil splash", "Water at the base of plants"]
+  },
+  {
+    "key": "potato_early_blight",
+    "crop": "Potato",
+    "disease_name": "Potato early blight",
+    "healthy": false,
+    "summary": "A fungal disease caused by Alternaria species. It usually appears first on older, stressed leaves and can reduce tuber yield.",
+    "symptoms": ["Dark brown spots with concentric rings on older leaves", "Yellow tissue around the spots", "Severe infection leads to dry, dead leaves"],
+    "management": ["Remove badly affected lower leaves and debris", "Keep plants adequately watered and fertilized to reduce stress", "Ask your local agriculture office about approved fungicides"],
+    "prevention": ["Rotate with non-solanaceous crops", "Use certified seed tubers", "Scout older leaves during warm, humid weather"]
+  },
+  {
+    "key": "potato_late_blight",
+    "crop": "Potato",
+    "disease_name": "Potato late blight",
+    "healthy": false,
+    "summary": "A fast-spreading disease caused by Phytophthora infestans. Cool, wet weather can cause rapid leaf and stem collapse and tuber rot.",
+    "symptoms": ["Large irregular water-soaked grey-green patches on leaves", "White fuzzy growth on leaf undersides in humid weather", "Brown rot spreading inward from the tuber skin"],
+    "management": ["Remove and destroy infected plants promptly; do not compost them", "Harvest tubers only after vines have died down and soil is dry", "Contact your local agriculture office urgently for outbreak advice"],
+    "prevention": ["Plant certified disease-free seed tubers", "Avoid overhead irrigation and low-lying waterlogged spots", "Choose resistant varieties where available"]
+  },
+  {
+    "key": "potato_healthy",
+    "crop": "Potato",
+    "disease_name": "No disease detected (potato)",
+    "healthy": true,
+    "summary": "The model found no disease class stronger than its confidence threshold. This does not prove the plant is disease-free.",
+    "symptoms": ["No clear disease pattern was identified in the photographed leaf"],
+    "management": ["Continue scouting, especially in cool wet weather", "Check soil moisture and hilling of potato rows", "Isolate any plant that suddenly wilts or develops dark patches"],
+    "prevention": ["Use certified seed tubers", "Rotate with non-solanaceous crops", "Avoid overhead watering and waterlogging"]
+  },
+  {
+    "key": "raspberry_healthy",
+    "crop": "Raspberry",
+    "disease_name": "No disease detected (raspberry)",
+    "healthy": true,
+    "summary": "The model found no disease class stronger than its confidence threshold. This does not prove the plant is disease-free.",
+    "symptoms": ["No clear disease pattern was identified in the photographed leaf"],
+    "management": ["Scout leaves and canes regularly", "Keep good airflow through the row", "Re-check plants that show yellowing or spots"],
+    "prevention": ["Prune old canes after fruiting", "Avoid overhead watering", "Keep weeds and plant debris away from the base"]
+  },
+  {
+    "key": "soybean_healthy",
+    "crop": "Soybean",
+    "disease_name": "No disease detected (soybean)",
+    "healthy": true,
+    "summary": "The model found no disease class stronger than its confidence threshold. This does not prove the plant is disease-free.",
+    "symptoms": ["No clear disease pattern was identified in the photographed leaf"],
+    "management": ["Continue scouting leaves and pods", "Keep field records of planting date and varieties", "Take another photo if spots or mosaic patterns appear"],
+    "prevention": ["Rotate with non-legume crops", "Use clean seed", "Avoid dense stands that trap humidity"]
+  },
+  {
+    "key": "squash_powdery_mildew",
+    "crop": "Squash",
+    "disease_name": "Powdery mildew (squash)",
+    "healthy": false,
+    "summary": "A fungal disease that coats squash leaves with white powdery growth. It thrives in warm, dry days with humid nights and can weaken vines.",
+    "symptoms": ["White powdery spots on upper and lower leaf surfaces", "Leaves may yellow, brown, and die prematurely", "Stems and young leaves can also be affected"],
+    "management": ["Remove the most affected leaves", "Improve airflow by spacing vines and controlling weeds", "Ask a local adviser about approved sulfur or other treatments"],
+    "prevention": ["Plant mildew-tolerant varieties", "Avoid excessive nitrogen and crowding", "Water at the base in the morning"]
+  },
+  {
+    "key": "strawberry_leaf_scorch",
+    "crop": "Strawberry",
+    "disease_name": "Strawberry leaf scorch",
+    "healthy": false,
+    "summary": "A fungal leaf disease of strawberry that causes dark spots and makes leaflets look scorched, reducing plant vigor.",
+    "symptoms": ["Irregular dark purple to brown spots on leaflets", "Spots join and the leaflet edges look scorched", "Heavy infection causes old leaves to die"],
+    "management": ["Remove old infected leaves after harvest", "Renovate beds and avoid overcrowding", "Ask your local agriculture office about approved fungicides"],
+    "prevention": ["Use clean planting material", "Keep leaves dry with drip irrigation where possible", "Rotate strawberry beds with other crops"]
+  },
+  {
+    "key": "strawberry_healthy",
+    "crop": "Strawberry",
+    "disease_name": "No disease detected (strawberry)",
+    "healthy": true,
+    "summary": "The model found no disease class stronger than its confidence threshold. This does not prove the plant is disease-free.",
+    "symptoms": ["No clear disease pattern was identified in the photographed leaf"],
+    "management": ["Continue scouting old and new leaves", "Check that beds are not waterlogged", "Re-check plants with spotted or scorched leaflets"],
+    "prevention": ["Use certified clean transplants", "Avoid wetting leaves when irrigating", "Remove old leaves and fruit regularly"]
+  },
+  {
+    "key": "tomato_bacterial_spot",
+    "crop": "Tomato",
+    "disease_name": "Tomato bacterial spot",
+    "healthy": false,
+    "summary": "A bacterial disease spread by splashing water and contaminated seed. Warm, wet weather can cause serious leaf loss and fruit blemishes.",
+    "symptoms": ["Small water-soaked spots that turn dark brown on leaves", "Spots may have yellow halos and leaves turn yellow", "Small raised dark scabs on green fruit"],
+    "management": ["Remove infected crop debris and volunteer tomato plants", "Avoid working among wet plants", "Ask local extension staff about copper-based sprays and rotation"],
+    "prevention": ["Use certified clean seed and seedlings", "Rotate with non-solanaceous crops", "Use drip irrigation or water at the base"]
+  },
+  {
+    "key": "tomato_early_blight",
+    "crop": "Tomato",
+    "disease_name": "Tomato early blight",
+    "healthy": false,
+    "summary": "A fungal disease that usually begins on older tomato leaves. It is worse when plants are stressed or suffering from leaf wetness.",
+    "symptoms": ["Dark brown spots with target-like concentric rings", "Yellowing around spots on lower leaves", "Progressive leaf drop, exposing fruit to sunscald"],
+    "management": ["Prune and remove affected lower leaves", "Mulch to stop soil splash onto leaves", "Ask a local adviser about approved fungicides when disease is spreading"],
+    "prevention": ["Rotate away from tomato, potato, and pepper", "Stake plants and keep good spacing", "Water consistently at the base"]
+  },
+  {
+    "key": "tomato_late_blight",
+    "crop": "Tomato",
+    "disease_name": "Tomato late blight",
+    "healthy": false,
+    "summary": "A destructive disease caused by Phytophthora infestans. It spreads rapidly in cool, cloudy, wet weather and can destroy a crop within days.",
+    "symptoms": ["Large greenish-black water-soaked patches on leaves", "Pale fuzzy mold on leaf undersides in humid weather", "Firm brown greasy patches on fruit"],
+    "management": ["Remove and destroy infected plants immediately; do not compost", "Avoid overhead irrigation and working in wet fields", "Contact your local agriculture office urgently for outbreak guidance"],
+    "prevention": ["Use certified disease-free seedlings", "Choose resistant varieties where available", "Avoid low, poorly drained planting sites"]
+  },
+  {
+    "key": "tomato_leaf_mold",
+    "crop": "Tomato",
+    "disease_name": "Tomato leaf mold",
+    "healthy": false,
+    "summary": "A fungal disease common in humid, poorly ventilated tomato plantings, especially in tunnels or greenhouses.",
+    "symptoms": ["Pale yellow blotches on the upper leaf surface", "Olive-green to brown fuzzy growth underneath the blotches", "Leaves curl, dry, and drop early"],
+    "management": ["Increase ventilation and reduce humidity", "Remove affected leaves and dispose of them away from the field", "Ask a local adviser about approved fungicides for protected crops"],
+    "prevention": ["Space plants for good airflow", "Avoid overhead watering and wet foliage overnight", "Grow resistant varieties where available"]
+  },
+  {
+    "key": "tomato_septoria_leaf_spot",
+    "crop": "Tomato",
+    "disease_name": "Tomato Septoria leaf spot",
+    "healthy": false,
+    "summary": "A fungal disease that starts on lower tomato leaves and spreads upward in wet weather, causing heavy leaf loss.",
+    "symptoms": ["Many small circular spots with grey-white centers and dark borders", "Tiny black dots in the center of spots", "Lower leaves yellow and drop progressively"],
+    "management": ["Remove infected lower leaves and fallen foliage", "Mulch to reduce soil splash", "Consult local extension staff about fungicide use when spread is rapid"],
+    "prevention": ["Rotate with non-solanaceous crops", "Stake or cage plants to reduce leaf contact with soil", "Avoid overhead irrigation"]
+  },
+  {
+    "key": "tomato_spider_mites",
+    "crop": "Tomato",
+    "disease_name": "Two-spotted spider mite damage",
+    "healthy": false,
+    "summary": "Spider mites are tiny sap-feeding pests, not fungi. Hot, dry conditions favour rapid build-up and can cause severe leaf bronzing.",
+    "symptoms": ["Fine yellow or white stippling on leaves", "Leaves turn bronze or yellow and dry", "Fine webbing on leaf undersides in heavy infestations"],
+    "management": ["Check leaf undersides with a hand lens for mites and eggs", "Spray leaves with water to reduce dust and mite numbers", "Conserve natural predators and ask local advisers about selective miticides"],
+    "prevention": ["Keep plants well watered during hot dry spells", "Avoid excessive nitrogen fertilizer", "Remove dust and weeds around the field"]
+  },
+  {
+    "key": "tomato_target_spot",
+    "crop": "Tomato",
+    "disease_name": "Tomato target spot",
+    "healthy": false,
+    "summary": "A fungal disease that produces target-like leaf spots and can also blemish fruit in warm, humid conditions.",
+    "symptoms": ["Small brown spots that enlarge with concentric rings", "Yellow halos around spots on leaves", "Dark sunken spots on fruit"],
+    "management": ["Remove affected leaves and crop debris", "Improve airflow by staking and spacing plants", "Ask local extension staff about approved fungicides"],
+    "prevention": ["Rotate with non-host crops", "Avoid overhead irrigation and long leaf-wet periods", "Keep field records of disease outbreaks"]
+  },
+  {
+    "key": "tomato_yellow_leaf_curl_virus",
+    "crop": "Tomato",
+    "disease_name": "Tomato yellow leaf curl virus",
+    "healthy": false,
+    "summary": "A viral disease spread by whiteflies. Infected plants are stunted and produce few fruit; there is no cure for the virus.",
+    "symptoms": ["Yellowing and upward curling of leaf edges", "Small leaves and stunted, bushy plant growth", "Flowers drop and fruit set is poor"],
+    "management": ["Remove and destroy infected plants", "Manage whitefly populations around the crop", "Use yellow sticky traps to monitor whiteflies; ask local advisers for whitefly control"],
+    "prevention": ["Plant resistant varieties where available", "Raise seedlings under insect netting", "Keep weeds that host whiteflies under control"]
+  },
+  {
+    "key": "tomato_mosaic_virus",
+    "crop": "Tomato",
+    "disease_name": "Tomato mosaic virus",
+    "healthy": false,
+    "summary": "A contagious virus spread by seed, hands, tools, and plant contact. It causes mottled leaves and uneven fruit ripening.",
+    "symptoms": ["Light and dark green mosaic patches on leaves", "Leaves may be distorted or fern-like", "Fruit ripens unevenly with yellow blotches"],
+    "management": ["Remove infected plants and avoid handling healthy plants afterward", "Wash hands and disinfect tools between plants", "Do not save seed from infected plants"],
+    "prevention": ["Use certified virus-free seed", "Control tobacco use and handling near tomato crops", "Choose resistant varieties where available"]
+  },
+  {
+    "key": "tomato_healthy",
+    "crop": "Tomato",
+    "disease_name": "No disease detected (tomato)",
+    "healthy": true,
+    "summary": "The model found no disease class stronger than its confidence threshold. This does not prove the plant is disease-free.",
+    "symptoms": ["No clear disease pattern was identified in the photographed leaf"],
+    "management": ["Continue scouting leaves, stems, and fruit weekly", "Check support and watering schedules", "Re-photograph any leaf showing new spots or curling"],
+    "prevention": ["Stake plants and space them for airflow", "Rotate with non-solanaceous crops", "Water at the base and avoid working in wet foliage"]
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "water-smart-rice",
+    "title": "Water-smart rice irrigation",
+    "category": "Rice",
+    "read_minutes": 3,
+    "version": 1,
+    "summary": "Practical steps to reduce water use while keeping rice healthy, including safe alternate wetting and drying.",
+    "content_md": "# Water-smart rice irrigation\n\nRice does not need to stand in deep water all season. Shallow water and safe alternate wetting and drying (AWD) can save water and fuel without sacrificing yield when managed carefully.\n\n## Before you start\n- Level the field so water is even and low spots do not stay flooded.\n- Repair bunds and canals so water is not lost through leaks.\n- AWD is easiest where you can control irrigation and drainage.\n\n## How to do safe AWD\n1. After transplanting or direct seeding, keep the field saturated during crop establishment.\n2. From about 10 days after transplanting (or the right stage advised by your local technician), let the water level fall naturally.\n3. Install a simple field water tube or observe a shallow observation well. Irrigate when the water level is about 15 cm below the soil surface. Avoid letting it drop further.\n4. During flowering, keep the field flooded or moist. Do not stress the crop at flowering.\n5. Stop irrigation about 10 to 14 days before harvest, depending on local advice and soil type.\n\n## Watch-outs\n- Sandy soils dry faster. Check more often and do not use the 15 cm rule on sandy soils without local advice.\n- Saline soils and areas with iron toxicity need different water management.\n- AWD reduces methane emissions and can lower pumping costs, but it is not a reason to skip scouting for pests and weeds.\n\n## Record it\nUse the farm activity log to note irrigation dates and water depth. After two or three irrigations you will see a pattern that fits your field.\n\n> Ask your municipal agriculture office or irrigation technician to confirm AWD is suitable for your soil and water supply."
+  },
+  {
+    "id": "tomato-leaf-disease-basics",
+    "title": "Tomato leaf diseases: scouting and first steps",
+    "category": "Tomato",
+    "read_minutes": 4,
+    "version": 1,
+    "summary": "How to tell common tomato leaf problems apart, scout properly, and act before disease spreads.",
+    "content_md": "# Tomato leaf diseases: scouting and first steps\n\nMost tomato leaf problems start on older, lower leaves and move upward. Early scouting and sanitation prevent small problems from becoming field-wide losses.\n\n## Scout the right way\n- Check at least 10 plants in five different parts of the field, not only the edge.\n- Look at the underside of leaves as well as the top.\n- Check lower leaves first: early blight, Septoria leaf spot, and leaf mold often begin there.\n- Note the pattern: small round spots with grey centers suggest Septoria; larger dark spots with rings suggest early blight; yellow patches on top with olive fuzz underneath suggest leaf mold.\n\n## Sanitation that works\n- Remove badly infected lower leaves in dry weather and carry them out of the field.\n- Stake or cage plants so leaves do not touch wet soil.\n- Mulch around the base to reduce soil splash.\n- Water at the soil line and avoid working among wet plants, which spreads bacteria and fungi.\n\n## When to ask for help\nContact your municipal agriculture office or local plant clinic when spots are spreading quickly, fruit is showing lesions, or plants wilt suddenly. Fungal diseases need different products from bacterial diseases, and misuse wastes money.\n\n## If you use a pesticide\n- Confirm the problem first. A photo scan is a screening aid, not a laboratory diagnosis.\n- Use only products registered for tomato and the target pest or disease.\n- Read and follow the label rate, protective clothing, pre-harvest interval, and storage instructions.\n- Do not mix products unless the label allows it.\n\nRecord scouting dates and what you saw in the activity log so you can compare seasons."
+  }
+]
